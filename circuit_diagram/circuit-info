@@ -1,0 +1,38 @@
+IoT-Based Air Quality & Pollution Monitoring Dashboard
+
+Circuit Diagram Information
+
+This project was implemented using Python-based virtual sensor simulation and does not require physical hardware components.
+
+The virtual sensors used in the simulation represent:
+
+1. MQ135 Air Quality Sensor
+   - Measures Air Quality Index (AQI) and pollution levels.
+
+2. DHT11 Temperature & Humidity Sensor
+   - Measures temperature and humidity values.
+
+3. ESP32/NodeMCU Controller (Simulated)
+   - Processes sensor data and generates outputs.
+
+4. Cloud Dashboard (Simulated)
+   - Displays environmental data through a Streamlit dashboard.
+
+Working Flow:
+
+Virtual Sensors
+       ↓
+Python Program
+       ↓
+Data Processing
+       ↓
+AQI Classification
+       ↓
+Alert Generation
+       ↓
+CSV Data Storage
+       ↓
+Streamlit Dashboard
+
+Note:
+No physical hardware components were used in this project. All sensor readings were generated through Python simulation for educational and demonstration purposes.
